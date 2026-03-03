@@ -6,7 +6,6 @@
 	"prefix": "nandoo-px-skins",
 	"badge_colour": "00ffa2",
 	"dependencies": [
-		"Steamodded (>=1.0.0~ALPHA-1404b)"
 	],
 	"main_file": "main.lua",
 	"version": "1.0.0"
